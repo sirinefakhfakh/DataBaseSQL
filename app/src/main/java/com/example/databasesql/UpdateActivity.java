@@ -25,14 +25,12 @@ public class UpdateActivity extends AppCompatActivity {
         editTextPhone = findViewById(R.id.editTextPhoneUpdate);
         buttonUpdate = findViewById(R.id.buttonUpdate);
         buttonCancel = findViewById(R.id.buttonCancel);
-
-        // Get data from Intent
+        
         userId = getIntent().getIntExtra("userId", -1);
         String name = getIntent().getStringExtra("userName");
         String email = getIntent().getStringExtra("userEmail");
         String phone = getIntent().getStringExtra("userPhone");
 
-        // Set data to EditTexts
         editTextNom.setText(name);
         editTextEmail.setText(email);
         editTextPhone.setText(phone);
